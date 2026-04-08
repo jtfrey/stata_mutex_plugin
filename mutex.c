@@ -81,7 +81,7 @@ MutexActionParse(
 
 /**
  * Stata output channel
- * The API can send strings of text back to State to print in the
+ * The API can send strings of text back to Stata to print in the
  * shell/log file.  There are two distinct channels:  one for general
  * output and one specifically for errors.
  */
